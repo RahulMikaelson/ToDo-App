@@ -1,0 +1,22 @@
+# Version Control
+.git/
+.gitignore
+
+# Dependencies
+node_modules/
+
+# Build Outputs
+dist/
+build/
+
+# Environment & Config
+.env*
+.vscode/
+.idea/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+.nyc_output/   
